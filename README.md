@@ -10,6 +10,7 @@ npm run dev
 ```
 
 The project builds both web and Lynx bundles with Rsbuild.
+The production build also copies the Lynx web runtime into `dist/lynx-runtime` for same-origin loading on GitHub Pages.
 
 ## Validation
 
