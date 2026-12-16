@@ -11,6 +11,14 @@ Use this guide when changing layout, color, typography, themes, or reusable visu
 - Use color to communicate hierarchy and interaction, not as decoration on every element.
 - Prefer clear, reusable tokens over one-off color values or per-component theme overrides.
 
+## Portfolio page structure
+
+- Keep a direct contact action and availability statement in the hero.
+- Follow the hero with impact metrics, then selected experience and outcomes so hiring teams see evidence early.
+- Continue with profile context, focus areas, open-source activity, and writing, then end with contact links.
+- Keep the desktop navigation aligned with the main sections. On mobile, keep the header compact and leave the hero contact action visible.
+- Use resume-backed work and outcomes for proof. Add a project showcase when there are approved case studies with enough detail to be useful.
+
 ## Where the system lives
 
 - `src/App.css` defines design tokens, semantic aliases, type roles, components, breakpoints, and both theme palettes.
@@ -34,6 +42,7 @@ Use this guide when changing layout, color, typography, themes, or reusable visu
 ## Typography and readability
 
 - Use the native system sans-serif stack already in `src/App.css` so web and Lynx use platform fonts without downloading a font asset. The stack prefers SF/system UI on Apple platforms, Segoe UI on Windows, Roboto on Android, and Noto Sans where available.
+- Apply the font stack directly to Lynx `<text>` elements; font declarations on ordinary ancestor views do not automatically reach Lynx text nodes.
 - Keep body copy at 16px or larger with line height around 1.6–1.75. Metadata and controls should remain at least 14px; uppercase section labels may be 12px when contrast is strong.
 - Use a small, consistent type hierarchy: display for the hero, heading for sections, body for paragraphs, and label for controls and metadata. Use weight and spacing to clarify hierarchy before adding more colors.
 - Allow English and Spanish copy to wrap naturally. Avoid fixed heights for text-heavy cards and headings.
@@ -46,6 +55,13 @@ Use this guide when changing layout, color, typography, themes, or reusable visu
 - Keep interactive targets at least 44px high and ensure visible text does not rely on hover; hover-only tooltips need an accessible text alternative.
 - Preserve keyboard and touch access to links and theme/language controls. Do not communicate state with color alone.
 - Keep theme and locale controls localized and accessible by name.
+
+## Motion and illustration
+
+- Prefer Lynx CSS transitions and `@keyframes` for small decorative motion that must work on both web and Lynx. Reserve Three.js for graphics that need actual 3D rendering.
+- Keep hero content stable and visible so visitors can scan Eduardo’s focus areas without waiting for an animation cycle. A subtle sequential emphasis on the row numbers may add motion, but must not hide or move the copy.
+- Use restrained hover emphasis to support exploration. Do not hide essential details in hover-only content, particularly on mobile.
+- If motion is added, keep it decorative, avoid layout-affecting properties and rapid flashing, and provide a reduced-motion state.
 
 ## When making a visual change
 

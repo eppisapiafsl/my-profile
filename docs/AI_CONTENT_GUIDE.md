@@ -30,6 +30,8 @@ Use this guide when adding or revising portfolio copy, translations, or locale b
 - Keep sentences concise and avoid inflated language, unsupported claims, and generic self-praise.
 - Preserve the scope and wording of approved metrics. Do not infer additional outcomes or combine figures in a way that changes their meaning.
 - Keep article ideas labeled as planned or in progress until Eduardo publishes them.
+- Make the portfolio’s contact goal visible near the start of the page. Keep email, phone, and LinkedIn contact details easy to reach.
+- State availability accurately: Eduardo is seeking a long-term position and is also open to independent contractor projects.
 
 ## Before changing copy
 

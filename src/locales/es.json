@@ -10,17 +10,49 @@
   "topbar": {
     "descriptor": "OPERACIONES MÓVILES · INGENIERÍA FULL STACK"
   },
+  "navigation": {
+    "experience": "Experiencia",
+    "impact": "Impacto",
+    "focusAreas": "Áreas clave",
+    "writing": "Artículos",
+    "contact": "Contacto"
+  },
   "hero": {
-    "eyebrow": "INGENIERO DE SOFTWARE · PLATAFORMAS MÓVILES Y PRODUCTO",
-    "titleLineOne": "Plataformas móviles.",
-    "titleLineTwo": "Productos de principio a fin.",
-    "introduction": "Soy Eduardo, ingeniero de software con más de 10 años de experiencia impulsando plataformas y operaciones móviles, y entregando productos para móvil, frontend y backend.",
-    "scrollLink": "Ver experiencia ↓",
-    "illustrationLabel": "Ilustración abstracta de una plataforma interconectada",
-    "illustrationCaption": "SISTEMAS QUE ESCALAN"
+    "eyebrow": "INGENIERO DE SOFTWARE SÉNIOR · OPERACIONES MÓVILES · FULL STACK",
+    "titleLineOne": "Desarrollo sistemas móviles.",
+    "titleLineTwo": "Y productos que escalan.",
+    "introduction": "Soy Eduardo, ingeniero de software con más de 10 años impulsando plataformas y operaciones móviles, y desarrollando productos para móvil, frontend y backend.",
+    "availability": "Abierto a puestos a largo plazo y proyectos como contratista independiente",
+    "emailCta": "Escríbeme",
+    "phoneLabel": "Llamar a Eduardo",
+    "linkedinLabel": "Conectar en LinkedIn",
+    "githubLabel": "Ver perfil de GitHub",
+    "resumeLabel": "Currículum",
+    "downloadResume": "Descargar currículum",
+    "illustrationLabel": "Cuatro áreas de experiencia en ingeniería con detalles sobre arquitectura móvil, ingeniería de lanzamientos, sistemas de datos y entrega de productos full stack",
+    "illustrationCaption": "CAPACIDADES PRINCIPALES DE INGENIERÍA",
+    "skillCount": "ÁREAS CLAVE",
+    "skills": [
+      {
+        "label": "Sistemas escalables",
+        "detail": "Arquitectura móvil · Bases de plataforma · Experiencia de desarrollo"
+      },
+      {
+        "label": "Lanzamientos móviles",
+        "detail": "Ingeniería de lanzamientos · CI/CD · Sistemas de compilación"
+      },
+      {
+        "label": "BigQuery y datos en tiempo real",
+        "detail": "Flujos de datos · Sistemas basados en eventos · Análisis financiero"
+      },
+      {
+        "label": "Entrega de extremo a extremo",
+        "detail": "Sistemas de diseño · Móvil · Frontend · Backend"
+      }
+    ]
   },
   "impact": {
-    "heading": "UNA DÉCADA DE INGENIERÍA",
+    "heading": "IMPACTO SELECCIONADO",
     "stats": [
       {
         "value": "1M+",
@@ -41,19 +73,19 @@
     ]
   },
   "about": {
-    "kicker": "01 — PERFIL",
-    "title": "Desarrollo plataformas y productos en toda la pila tecnológica.",
+    "kicker": "02 — PERFIL",
+    "title": "Ingeniería de software en toda la pila tecnológica.",
     "paragraphOne": "Mi experiencia abarca ingeniería móvil, frontend y backend: desde soluciones bancarias seguras y sistemas financieros en tiempo real hasta productos de salud digital para más de un millón de personas.",
     "paragraphTwo": "Operaciones móviles y experiencia de desarrollo son mis principales fortalezas. En Hinge Health cofundé y lideré el equipo de Mobile Operations and Developer Experience. Impulsé la arquitectura móvil, la ingeniería de lanzamientos, CI/CD y los estándares técnicos en una organización con más de 100 colaboradores. También disfruto resolver retos de producto y sistemas en toda la pila tecnológica.",
     "principles": [
-      "01  Diseñar para escalar",
-      "02  Hacer predecibles los lanzamientos",
-      "03  Mejorar los flujos de desarrollo"
+      "Diseñar para escalar",
+      "Hacer predecibles los lanzamientos",
+      "Mejorar los flujos de desarrollo"
     ]
   },
   "experience": {
-    "kicker": "02 — EXPERIENCIA",
-    "title": "Experiencia y resultados seleccionados.",
+    "kicker": "01 — EXPERIENCIA",
+    "title": "Experiencia y resultados.",
     "aside": "Operaciones móviles · Producto · Fintech",
     "entries": [
       {
@@ -68,7 +100,7 @@
         "company": "Hinge Health",
         "role": "Ingeniero de Software Sénior · Plataforma Móvil",
         "detail": "Cofundé y lideré Mobile Operations and Developer Experience, estableciendo las bases de plataforma, los estándares y las herramientas para una organización móvil con más de 100 colaboradores.",
-        "outcome": "Inicio: 1–2 min → ~10 s · Tiempo de integración: −60%"
+        "outcome": "Inicio de app: 1–2 min → ~10 s · Tiempo de integración: −60%"
       },
       {
         "period": "2020 — 2021",
@@ -87,7 +119,7 @@
     ]
   },
   "github": {
-    "kicker": "03 — ACTIVIDAD EN CÓDIGO ABIERTO",
+    "kicker": "— ACTIVIDAD EN CÓDIGO ABIERTO",
     "title": "Seis años de actividad en GitHub.",
     "totalLabel": "Eventos de contribución en GitHub · 2021–2026",
     "definition": "Cada barra muestra el total anual de eventos de contribución, no solo commits. Pasa el cursor sobre una barra para ver detalles.",
@@ -106,7 +138,7 @@
     "snapshotNote": "Datos consultados el 16 de diciembre de 2026 · 2026 es el acumulado del año"
   },
   "toolkit": {
-    "kicker": "04 — ÁREAS DE PRÁCTICA",
+    "kicker": "03 — ÁREAS DE PRÁCTICA",
     "title": "Operaciones móviles es mi especialidad; mi experiencia abarca toda la pila.",
     "groups": [
       {

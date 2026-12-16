@@ -10,17 +10,49 @@
   "topbar": {
     "descriptor": "MOBILE OPERATIONS · FULL-STACK ENGINEERING"
   },
+  "navigation": {
+    "experience": "Experience",
+    "impact": "Impact",
+    "focusAreas": "Focus areas",
+    "writing": "Writing",
+    "contact": "Contact"
+  },
   "hero": {
-    "eyebrow": "SOFTWARE ENGINEER · MOBILE PLATFORM & PRODUCT ENGINEERING",
-    "titleLineOne": "Mobile platforms.",
-    "titleLineTwo": "Products from end to end.",
-    "introduction": "I’m Eduardo, a software engineer with 10+ years of experience driving mobile platform and operations work while delivering products across mobile, frontend, and backend.",
-    "scrollLink": "Explore experience ↓",
-    "illustrationLabel": "Abstract illustration of an interconnected platform",
-    "illustrationCaption": "SYSTEMS THAT SCALE"
+    "eyebrow": "SENIOR SOFTWARE ENGINEER · MOBILE OPERATIONS · FULL STACK",
+    "titleLineOne": "I build mobile systems.",
+    "titleLineTwo": "And products that scale.",
+    "introduction": "I’m Eduardo, a software engineer with 10+ years driving mobile platform and operations work, and delivering products across mobile, frontend, and backend.",
+    "availability": "Open to long-term roles and independent contract projects",
+    "emailCta": "Email Eduardo",
+    "phoneLabel": "Call Eduardo",
+    "linkedinLabel": "Connect on LinkedIn",
+    "githubLabel": "View GitHub profile",
+    "resumeLabel": "Resume",
+    "downloadResume": "Download resume",
+    "illustrationLabel": "Four engineering focus areas with details about mobile architecture, release engineering, data systems, and full-stack product delivery",
+    "illustrationCaption": "CORE ENGINEERING CAPABILITIES",
+    "skillCount": "FOCUS AREAS",
+    "skills": [
+      {
+        "label": "Systems that scale",
+        "detail": "Mobile architecture · Platform foundations · Developer experience"
+      },
+      {
+        "label": "Mobile releases",
+        "detail": "Release engineering · CI/CD · Build systems"
+      },
+      {
+        "label": "BigQuery & real-time data",
+        "detail": "Data pipelines · Event-driven systems · Financial analytics"
+      },
+      {
+        "label": "End-to-end delivery",
+        "detail": "Design systems · Mobile · Frontend · Backend"
+      }
+    ]
   },
   "impact": {
-    "heading": "A DECADE OF ENGINEERING",
+    "heading": "SELECTED IMPACT",
     "stats": [
       {
         "value": "1M+",
@@ -41,19 +73,19 @@
     ]
   },
   "about": {
-    "kicker": "01 — PROFILE",
-    "title": "I build platforms and products across the stack.",
+    "kicker": "02 — PROFILE",
+    "title": "Software engineering across the stack.",
     "paragraphOne": "My work spans mobile, frontend, and backend engineering, from secure banking and real-time financial systems to digital healthcare serving more than a million people.",
     "paragraphTwo": "Mobile Operations and developer experience are my core strengths. At Hinge Health, I co-founded and led the Mobile Operations and Developer Experience team. I drove mobile architecture, release engineering, CI/CD, and engineering standards across an organization with more than 100 contributors. I also enjoy solving product and system problems across the full stack.",
     "principles": [
-      "01  Design for scale",
-      "02  Make releases predictable",
-      "03  Improve developer workflows"
+      "Design for scale",
+      "Make releases predictable",
+      "Improve developer workflows"
     ]
   },
   "experience": {
-    "kicker": "02 — EXPERIENCE",
-    "title": "Selected work and outcomes.",
+    "kicker": "01 — EXPERIENCE",
+    "title": "Experience and outcomes.",
     "aside": "Mobile Ops · Product engineering · Fintech",
     "entries": [
       {
@@ -68,7 +100,7 @@
         "company": "Hinge Health",
         "role": "Senior Software Engineer · Mobile Platform",
         "detail": "Co-founded and led Mobile Operations and Developer Experience, establishing the platform foundations, standards, and tooling behind a 100+ contributor mobile organization.",
-        "outcome": "Startup: 1–2 min → ~10 sec · Merge time: −60%"
+        "outcome": "App startup: 1–2 min → ~10 sec · Merge time: −60%"
       },
       {
         "period": "2020 — 2021",
@@ -87,7 +119,7 @@
     ]
   },
   "github": {
-    "kicker": "03 — OPEN SOURCE ACTIVITY",
+    "kicker": "— OPEN SOURCE ACTIVITY",
     "title": "Six years of GitHub activity.",
     "totalLabel": "GitHub contribution events · 2021–2026",
     "definition": "Each bar shows the year’s total contribution events, not commits alone. Hover over a bar for details.",
@@ -106,7 +138,7 @@
     "snapshotNote": "Snapshot retrieved December 16, 2026 · 2026 is year to date"
   },
   "toolkit": {
-    "kicker": "04 — AREAS OF PRACTICE",
+    "kicker": "03 — AREAS OF PRACTICE",
     "title": "Mobile Ops is my specialty; my engineering spans the full stack.",
     "groups": [
       {

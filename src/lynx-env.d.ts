@@ -15,6 +15,7 @@ declare module '@lynx-js/react/jsx-runtime' {
         'aria-label'?: string;
         children?: import('react').ReactNode;
         className?: string;
+        download?: string;
         href: string;
         rel?: string;
         target?: '_blank' | '_self';

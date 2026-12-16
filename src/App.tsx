@@ -1,5 +1,6 @@
 import { useCallback, useState } from '@lynx-js/react';
 
+import resumePdf from './assets/Resumen2026.pdf';
 import { i18n } from './localization/i18n.js';
 import type { Locale, TranslationCatalog } from './localization/types.js';
 
@@ -31,10 +32,29 @@ export function App() {
   const t = (key: string) => i18n.t(key);
   const translateObject = <T,>(key: string) =>
     i18n.t(key, { returnObjects: true }) as T;
+  const heroSkills =
+    translateObject<TranslationCatalog['hero']['skills']>('hero.skills');
 
   const toggleTheme = useCallback(() => {
     'background only';
     setLightTheme((currentTheme) => !currentTheme);
+  }, []);
+
+  const scrollToSection = useCallback((sectionId: string) => {
+    'background only';
+    lynx
+      .createSelectorQuery()
+      .select(`#${sectionId}`)
+      .invoke({
+        method: 'scrollIntoView',
+        params: {
+          scrollIntoViewOptions: {
+            block: 'start',
+            behavior: 'smooth',
+          },
+        },
+      })
+      .exec();
   }, []);
 
   const toggleLocale = useCallback(async () => {
@@ -54,9 +74,42 @@ export function App() {
             <text className="wordmark-mark">EP</text>
             <text className="wordmark-name">Eduardo Pisapia</text>
           </view>
-          <view className="topbar-note">
-            <view className="status-dot" />
-            <text className="topbar-note-text">{t('topbar.descriptor')}</text>
+          <view className="topbar-nav">
+            <view
+              className="topbar-nav-item"
+              bindtap={() => scrollToSection('impact')}
+            >
+              <a className="topbar-nav-link" href="#impact">
+                <text>{t('navigation.impact')}</text>
+              </a>
+            </view>
+            <view
+              className="topbar-nav-item"
+              bindtap={() => scrollToSection('experience')}
+            >
+              <a className="topbar-nav-link" href="#experience">
+                <text>{t('navigation.experience')}</text>
+              </a>
+            </view>
+            <view
+              className="topbar-nav-item"
+              bindtap={() => scrollToSection('focus-areas')}
+            >
+              <a className="topbar-nav-link" href="#focus-areas">
+                <text>{t('navigation.focusAreas')}</text>
+              </a>
+            </view>
+            <view
+              className="topbar-nav-item"
+              bindtap={() => scrollToSection('writing')}
+            >
+              <a className="topbar-nav-link" href="#writing">
+                <text>{t('navigation.writing')}</text>
+              </a>
+            </view>
+            <a className="topbar-nav-link" href="#contact">
+              <text>{t('navigation.contact')}</text>
+            </a>
           </view>
           <view
             className="locale-toggle"
@@ -95,28 +148,102 @@ export function App() {
               </text>
             </text>
             <text className="hero-intro">{t('hero.introduction')}</text>
-            <view className="hero-actions">
-              <text className="hero-email" text-selection>
-                eppisapia@gmail.com ↗
+            <view className="hero-availability">
+              <view className="status-dot" />
+              <text className="hero-availability-text">
+                {t('hero.availability')}
               </text>
-              <text className="hero-link">{t('hero.scrollLink')}</text>
+              <a
+                className="hero-resume-button"
+                href={resumePdf}
+                download="Resumen2026.pdf"
+                aria-label={t('hero.downloadResume')}
+              >
+                <svg
+                  className="hero-resume-icon"
+                  content={`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v3h14v-3" stroke="#211A08" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`}
+                />
+                <text className="hero-resume-label">{t('hero.resumeLabel')}</text>
+              </a>
             </view>
+
+   
+            <view className="hero-social-links">
+                            <a
+              className="hero-email-link"
+              href="mailto:eppisapia@gmail.com"
+              aria-label={`${t('hero.emailCta')}: eppisapia@gmail.com`}
+            >
+              <svg
+                className="hero-email-icon"
+                content={`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none"><path d="M4 8v17" stroke="#4285F4" stroke-width="4" stroke-linecap="round"/><path d="m4 8 12 10L28 8" stroke="#EA4335" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M28 8v17" stroke="#34A853" stroke-width="4" stroke-linecap="round"/><path d="M4 25h24" stroke="#FBBC04" stroke-width="4" stroke-linecap="round"/></svg>`}
+              />
+              <text className="hero-email-link-text">eppisapia@gmail.com</text>
+            </a>
+              <a
+                className="hero-secondary-link hero-icon-link"
+                href="tel:+17868490106"
+                aria-label={`${t('hero.phoneLabel')}: +1 (786) 849-0106`}
+              >
+                <svg
+                  className="hero-social-icon hero-phone-icon"
+                  content={`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"><path d="M7.1 3.8h2.6l1.2 4-1.8 1.5a14 14 0 0 0 5.6 5.6l1.5-1.8 4 1.2v2.6a2 2 0 0 1-2.2 2A16 16 0 0 1 5.1 6a2 2 0 0 1 2-2.2Z" stroke="#20262A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`}
+                />
+                <text>+1 (786) 849-0106</text>
+              </a>
+              <a
+                className="hero-secondary-link hero-icon-link"
+                href="https://www.linkedin.com/in/eduardo-pisapia-423912138"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={t('hero.linkedinLabel')}
+              >
+                <svg
+                  className="hero-social-icon hero-linkedin-icon"
+                  content={`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="#0A66C2" d="M4 2h16a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"/><path fill="#fff" d="M6.2 9.2h2.6v8.6H6.2V9.2Zm1.3-4.1a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Zm3 4.1H13v1.2c.4-.7 1.2-1.5 2.8-1.5 2.7 0 3.2 1.8 3.2 4v4.9h-2.6v-4.4c0-1.1 0-2.1-1.4-2.1s-1.6 1-1.6 2.1v4.4h-2.6V9.2Z"/></svg>`}
+                />
+                <text>LinkedIn ↗</text>
+              </a>
+              <a
+                className="hero-secondary-link hero-icon-link"
+                href="https://github.com/eppisapiafsl"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={t('hero.githubLabel')}
+              >
+                <svg
+                  className="hero-social-icon hero-github-icon"
+                  content={`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect x="1" y="1" width="30" height="30" rx="8" fill="#fff"/><path fill="#20262A" d="M16 5a11 11 0 0 0-3.5 21.4c.55.1.75-.25.75-.53v-1.84c-3.07.67-3.72-1.3-3.72-1.3-.5-1.27-1.23-1.61-1.23-1.61-1-.69.08-.68.08-.68 1.1.08 1.68 1.12 1.68 1.12.98 1.67 2.57 1.19 3.2.91.1-.71.38-1.2.7-1.48-2.45-.28-5.02-1.23-5.02-5.47 0-1.21.43-2.2 1.13-2.97-.11-.28-.5-1.41.1-2.94 0 0 .92-.3 3.02 1.13a10.5 10.5 0 0 1 5.5 0c2.1-1.43 3.02-1.13 3.02-1.13.6 1.53.22 2.66.11 2.94.71.77 1.13 1.76 1.13 2.97 0 4.25-2.57 5.18-5.03 5.45.4.34.75 1.02.75 2.06v3.06c0 .29.2.64.76.53A11 11 0 0 0 16 5Z"/></svg>`}
+                />
+                <text>GitHub ↗</text>
+              </a>
+            </view>
+         
           </view>
-          <view className="hero-art" aria-label={t('hero.illustrationLabel')}>
-            <view className="art-orbit orbit-one" />
-            <view className="art-orbit orbit-two" />
-            <view className="art-core">
-              <text className="art-core-text">EP</text>
+          <view
+            className="hero-capabilities"
+            aria-label={t('hero.illustrationLabel')}
+          >
+            <view className="capabilities-heading">
+              <text className="capabilities-title">
+                {t('hero.illustrationCaption')}
+              </text>
+              <text className="capabilities-count">{t('hero.skillCount')}</text>
             </view>
-            <view className="art-node node-one" />
-            <view className="art-node node-two" />
-            <view className="art-node node-three" />
-            <text className="art-caption">{t('hero.illustrationCaption')}</text>
-            <text className="art-index">01 / 04</text>
+            <view className="capability-list">
+              {heroSkills.map((skill) => (
+                <view className="capability-row" key={skill.label}>
+                  <view className="capability-copy">
+                    <text className="capability-label">{skill.label}</text>
+                    <text className="capability-detail">{skill.detail}</text>
+                  </view>
+                </view>
+              ))}
+            </view>
           </view>
         </view>
 
-        <view className="signal-strip">
+        <view className="signal-strip impact-showcase" id="impact">
           <text className="signal-label">{t('impact.heading')}</text>
           <view className="stat-grid">
             {translateObject<TranslationCatalog['impact']['stats']>(
@@ -130,27 +257,7 @@ export function App() {
           </view>
         </view>
 
-        <view className="section about-section">
-          <view className="section-heading">
-            <text className="section-kicker">{t('about.kicker')}</text>
-            <text className="section-title">{t('about.title')}</text>
-          </view>
-          <view className="about-copy">
-            <text className="body-copy">{t('about.paragraphOne')}</text>
-            <text className="body-copy">{t('about.paragraphTwo')}</text>
-            <view className="principles">
-              {translateObject<TranslationCatalog['about']['principles']>(
-                'about.principles',
-              ).map((principle) => (
-                <text className="principle" key={principle}>
-                  {principle}
-                </text>
-              ))}
-            </view>
-          </view>
-        </view>
-
-        <view className="work-section">
+        <view className="work-section" id="experience">
           <view className="section work-heading">
             <view>
               <text className="section-kicker">{t('experience.kicker')}</text>
@@ -175,6 +282,43 @@ export function App() {
               </view>
             </view>
           ))}
+        </view>
+
+        <view className="section about-section">
+          <view className="section-heading">
+            <text className="section-kicker">{t('about.kicker')}</text>
+            <text className="section-title">{t('about.title')}</text>
+          </view>
+          <view className="about-copy">
+            <text className="body-copy">{t('about.paragraphOne')}</text>
+            <text className="body-copy">{t('about.paragraphTwo')}</text>
+            <view className="principles">
+              {translateObject<TranslationCatalog['about']['principles']>(
+                'about.principles',
+              ).map((principle) => (
+                <text className="principle" key={principle}>
+                  {principle}
+                </text>
+              ))}
+            </view>
+          </view>
+        </view>
+
+        <view className="section toolkit-section" id="focus-areas">
+          <view className="section-heading">
+            <text className="section-kicker">{t('toolkit.kicker')}</text>
+            <text className="section-title">{t('toolkit.title')}</text>
+          </view>
+          <view className="tool-groups">
+            {translateObject<TranslationCatalog['toolkit']['groups']>(
+              'toolkit.groups',
+            ).map((group) => (
+              <view className="tool-group" key={group.label}>
+                <text className="tool-label">{group.label}</text>
+                <text className="tool-list">{group.items}</text>
+              </view>
+            ))}
+          </view>
         </view>
 
         <view className="github-section">
@@ -265,24 +409,7 @@ export function App() {
           </view>
         </view>
 
-        <view className="section toolkit-section">
-          <view className="section-heading">
-            <text className="section-kicker">{t('toolkit.kicker')}</text>
-            <text className="section-title">{t('toolkit.title')}</text>
-          </view>
-          <view className="tool-groups">
-            {translateObject<TranslationCatalog['toolkit']['groups']>(
-              'toolkit.groups',
-            ).map((group) => (
-              <view className="tool-group" key={group.label}>
-                <text className="tool-label">{group.label}</text>
-                <text className="tool-list">{group.items}</text>
-              </view>
-            ))}
-          </view>
-        </view>
-
-        <view className="writing-section">
+        <view className="writing-section" id="writing">
           <view className="section writing-heading">
             <view>
               <text className="section-kicker">{t('writing.kicker')}</text>
@@ -308,7 +435,7 @@ export function App() {
           </view>
         </view>
 
-        <view className="contact-section">
+        <view className="contact-section" id="contact">
           <text className="section-kicker contact-kicker">
             {t('contact.kicker')}
           </text>
