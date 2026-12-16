@@ -26,7 +26,7 @@ const formatNumber = (value: number, locale: Locale) =>
   String(value).replace(/\B(?=(\d{3})+(?!\d))/g, locale === 'es' ? '.' : ',');
 
 export function App() {
-  const [warmTheme, setWarmTheme] = useState(false);
+  const [lightTheme, setLightTheme] = useState(false);
   const [locale, setLocale] = useState<Locale>('en');
   const t = (key: string) => i18n.t(key);
   const translateObject = <T,>(key: string) =>
@@ -34,7 +34,7 @@ export function App() {
 
   const toggleTheme = useCallback(() => {
     'background only';
-    setWarmTheme((currentTheme) => !currentTheme);
+    setLightTheme((currentTheme) => !currentTheme);
   }, []);
 
   const toggleLocale = useCallback(async () => {
@@ -46,7 +46,9 @@ export function App() {
 
   return (
     <scroll-view className="page-scroll" scroll-y>
-      <view className={`site-shell ${warmTheme ? 'theme-warm' : 'theme-dark'}`}>
+      <view
+        className={`site-shell ${lightTheme ? 'theme-light' : 'theme-dark'}`}
+      >
         <view className="topbar">
           <view className="wordmark">
             <text className="wordmark-mark">EP</text>
@@ -72,12 +74,12 @@ export function App() {
           <view
             className="theme-toggle"
             bindtap={toggleTheme}
-            aria-label={`${t('controls.theme')}: ${warmTheme ? t('controls.darkTheme') : t('controls.warmTheme')}`}
+            aria-label={`${t('controls.theme')}: ${lightTheme ? t('controls.darkTheme') : t('controls.lightTheme')}`}
           >
             <text className="theme-toggle-text">
-              {warmTheme
-                ? `◐  ${t('controls.warmTheme')}`
-                : `◑  ${t('controls.darkTheme')}`}
+              {lightTheme
+                ? `◐  ${t('controls.darkTheme')}`
+                : `◑  ${t('controls.lightTheme')}`}
             </text>
           </view>
         </view>
