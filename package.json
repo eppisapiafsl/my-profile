@@ -14,6 +14,8 @@
   },
   "dependencies": {
     "@lynx-js/react": "^0.129.3",
+    "@lynx-js/web-core": "^0.30.0",
+    "@lynx-js/web-elements": "^0.12.22",
     "i18next": "^23.16.8"
   },
   "devDependencies": {

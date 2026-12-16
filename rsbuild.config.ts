@@ -34,13 +34,7 @@ export default defineConfig({
   server: {
     publicDir: [
       {
-        name: path.join(
-          __dirname,
-          '../',
-          // Please replace this with your actual Lynx project name
-          'my-profile',
-          'dist',
-        ),
+        name: path.join(__dirname, 'public'),
       },
     ],
   },
