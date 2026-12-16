@@ -13,7 +13,8 @@
     "typecheck": "tsc --build --pretty false"
   },
   "dependencies": {
-    "@lynx-js/react": "^0.129.3"
+    "@lynx-js/react": "^0.129.3",
+    "i18next": "^23.16.8"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

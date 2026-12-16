@@ -1,13 +1,9 @@
 import { useCallback, useState } from '@lynx-js/react';
 
-import './App.css';
+import { i18n } from './localization/i18n.js';
+import type { Locale, TranslationCatalog } from './localization/types.js';
 
-const impactStats = [
-  { value: '1M+', label: 'people supported' },
-  { value: '99.95%', label: 'crash-free sessions' },
-  { value: '40%', label: 'faster build cycles' },
-  { value: '100+', label: 'engineers enabled' },
-];
+import './App.css';
 
 const githubActivity = [
   { year: '2026', contributions: 39 },
@@ -26,79 +22,27 @@ const highestYearlyContributionCount = Math.max(
   ...githubActivity.map((year) => year.contributions),
 );
 
-const experience = [
-  {
-    period: '2026 — NOW',
-    company: 'Independent',
-    role: 'Senior Software Engineer · Full Stack & Mobile',
-    detail:
-      'Partnering with teams to design and deliver web, mobile, and backend solutions, from architecture and implementation through integration and release.',
-    outcome: 'Product delivery & mobile operations',
-  },
-  {
-    period: '2021 — 2025',
-    company: 'Hinge Health',
-    role: 'Senior Software Engineer · Mobile Platform',
-    detail:
-      'Co-founded Mobile Operations and Developer Experience, shaping the systems, standards, and workflows behind a 100+ contributor mobile organization.',
-    outcome: 'Startup: 1–2 min → ~10 sec · Merge time: −60%',
-  },
-  {
-    period: '2020 — 2021',
-    company: 'BITA',
-    role: 'Full Stack Software Engineer',
-    detail:
-      'Built event-driven financial data services and real-time investment index experiences, from RabbitMQ pipelines to market visualization dashboards.',
-    outcome: 'Real-time market data & analytics',
-  },
-  {
-    period: '2016 — 2020',
-    company: 'Product teams in fintech & social',
-    role: 'Senior Software Engineer',
-    detail:
-      'Shipped mobile products across healthcare, social, and banking, including a peer-to-peer payment app built for millions of customers.',
-    outcome: 'Mobile products built for scale',
-  },
-];
-
-const articles = [
-  {
-    category: 'MOBILE OPERATIONS',
-    title: 'A release process people can trust',
-    summary:
-      'A field guide to release ownership, predictable CI, and the small operational habits that make mobile delivery calmer.',
-    status: 'IN THE WORKS',
-  },
-  {
-    category: 'PLATFORM ENGINEERING',
-    title: 'What changes when a mobile team grows past 100 engineers?',
-    summary:
-      'The platform decisions, release habits, and shared ownership that help a mobile organization scale without slowing down.',
-    status: 'PLANNED',
-  },
-  {
-    category: 'PERFORMANCE',
-    title: 'From a two-minute startup to ten seconds',
-    summary:
-      'A practical look at profiling startup paths, finding architectural bottlenecks, and improving the first moment of an app.',
-    status: 'PLANNED',
-  },
-  {
-    category: 'ENGINEERING CULTURE',
-    title: 'Developer experience is a product with engineers as its users',
-    summary:
-      'How thoughtful tooling, CI, and clear defaults can make quality the easiest path for a growing team.',
-    status: 'PLANNED',
-  },
-];
+const formatNumber = (value: number, locale: Locale) =>
+  String(value).replace(/\B(?=(\d{3})+(?!\d))/g, locale === 'es' ? '.' : ',');
 
 export function App() {
   const [warmTheme, setWarmTheme] = useState(false);
+  const [locale, setLocale] = useState<Locale>('en');
+  const t = (key: string) => i18n.t(key);
+  const translateObject = <T,>(key: string) =>
+    i18n.t(key, { returnObjects: true }) as T;
 
   const toggleTheme = useCallback(() => {
     'background only';
     setWarmTheme((currentTheme) => !currentTheme);
   }, []);
+
+  const toggleLocale = useCallback(async () => {
+    'background only';
+    const nextLocale: Locale = locale === 'en' ? 'es' : 'en';
+    await i18n.changeLanguage(nextLocale);
+    setLocale(nextLocale);
+  }, [locale]);
 
   return (
     <scroll-view className="page-scroll" scroll-y>
@@ -110,42 +54,53 @@ export function App() {
           </view>
           <view className="topbar-note">
             <view className="status-dot" />
-            <text className="topbar-note-text">
-              MOBILE PLATFORM ENGINEERING
-            </text>
+            <text className="topbar-note-text">{t('topbar.descriptor')}</text>
           </view>
-          <view className="theme-toggle" bindtap={toggleTheme}>
+          <view
+            className="locale-toggle"
+            bindtap={toggleLocale}
+            aria-label={
+              locale === 'en'
+                ? t('controls.switchToSpanish')
+                : t('controls.switchToEnglish')
+            }
+          >
+            <text className="locale-current">{locale.toUpperCase()}</text>
+            <text className="locale-separator">/</text>
+            <text className="locale-next">{locale === 'en' ? 'ES' : 'EN'}</text>
+          </view>
+          <view
+            className="theme-toggle"
+            bindtap={toggleTheme}
+            aria-label={`${t('controls.theme')}: ${warmTheme ? t('controls.darkTheme') : t('controls.warmTheme')}`}
+          >
             <text className="theme-toggle-text">
-              {warmTheme ? '◐  Warm' : '◑  Dark'}
+              {warmTheme
+                ? `◐  ${t('controls.warmTheme')}`
+                : `◑  ${t('controls.darkTheme')}`}
             </text>
           </view>
         </view>
 
         <view className="hero">
           <view className="hero-copy">
-            <text className="eyebrow">
-              SOFTWARE ENGINEER · PLATFORM BUILDER
-            </text>
+            <text className="eyebrow">{t('hero.eyebrow')}</text>
             <text className="hero-title">
-              I make mobile teams{'\n'}
-              <text className="hero-title-accent">move with confidence.</text>
+              {t('hero.titleLineOne')}
+              {'\n'}
+              <text className="hero-title-accent">
+                {t('hero.titleLineTwo')}
+              </text>
             </text>
-            <text className="hero-intro">
-              I’m Eduardo, a software engineer with 10+ years building mobile
-              platforms, developer experiences, and reliable products for
-              millions of people.
-            </text>
+            <text className="hero-intro">{t('hero.introduction')}</text>
             <view className="hero-actions">
               <text className="hero-email" text-selection>
                 eppisapia@gmail.com ↗
               </text>
-              <text className="hero-link">Scroll to explore ↓</text>
+              <text className="hero-link">{t('hero.scrollLink')}</text>
             </view>
           </view>
-          <view
-            className="hero-art"
-            aria-label="Abstract illustration of a growing platform"
-          >
+          <view className="hero-art" aria-label={t('hero.illustrationLabel')}>
             <view className="art-orbit orbit-one" />
             <view className="art-orbit orbit-two" />
             <view className="art-core">
@@ -154,15 +109,17 @@ export function App() {
             <view className="art-node node-one" />
             <view className="art-node node-two" />
             <view className="art-node node-three" />
-            <text className="art-caption">SYSTEMS THAT SCALE</text>
+            <text className="art-caption">{t('hero.illustrationCaption')}</text>
             <text className="art-index">01 / 04</text>
           </view>
         </view>
 
         <view className="signal-strip">
-          <text className="signal-label">A DECADE OF BUILDING</text>
+          <text className="signal-label">{t('impact.heading')}</text>
           <view className="stat-grid">
-            {impactStats.map((stat) => (
+            {translateObject<TranslationCatalog['impact']['stats']>(
+              'impact.stats',
+            ).map((stat) => (
               <view className="stat" key={stat.label}>
                 <text className="stat-value">{stat.value}</text>
                 <text className="stat-label">{stat.label}</text>
@@ -173,29 +130,20 @@ export function App() {
 
         <view className="section about-section">
           <view className="section-heading">
-            <text className="section-kicker">01 — A LITTLE ABOUT ME</text>
-            <text className="section-title">
-              Good platforms make great work feel easier.
-            </text>
+            <text className="section-kicker">{t('about.kicker')}</text>
+            <text className="section-title">{t('about.title')}</text>
           </view>
           <view className="about-copy">
-            <text className="body-copy">
-              I work where product engineering meets the systems that help teams
-              ship. My career has taken me from secure banking and real-time
-              financial platforms to digital healthcare at a million-user scale.
-            </text>
-            <text className="body-copy">
-              At Hinge Health, I helped grow mobile operations and developer
-              experience across a 100+ engineer ecosystem. I care about
-              architecture that lasts, releases people can trust, and tools that
-              give engineers more room to do their best work.
-            </text>
+            <text className="body-copy">{t('about.paragraphOne')}</text>
+            <text className="body-copy">{t('about.paragraphTwo')}</text>
             <view className="principles">
-              <text className="principle">
-                01 Build for the people using it
-              </text>
-              <text className="principle">02 Make quality the default</text>
-              <text className="principle">03 Improve the whole system</text>
+              {translateObject<TranslationCatalog['about']['principles']>(
+                'about.principles',
+              ).map((principle) => (
+                <text className="principle" key={principle}>
+                  {principle}
+                </text>
+              ))}
             </view>
           </view>
         </view>
@@ -203,12 +151,14 @@ export function App() {
         <view className="work-section">
           <view className="section work-heading">
             <view>
-              <text className="section-kicker">02 — SELECTED EXPERIENCE</text>
-              <text className="section-title">A few chapters so far.</text>
+              <text className="section-kicker">{t('experience.kicker')}</text>
+              <text className="section-title">{t('experience.title')}</text>
             </view>
-            <text className="section-aside">Platform · Mobile · Fintech</text>
+            <text className="section-aside">{t('experience.aside')}</text>
           </view>
-          {experience.map((item, index) => (
+          {translateObject<TranslationCatalog['experience']['entries']>(
+            'experience.entries',
+          ).map((item, index) => (
             <view className="experience-row" key={item.company}>
               <text className="experience-index">0{index + 1}</text>
               <text className="experience-period">{item.period}</text>
@@ -228,22 +178,19 @@ export function App() {
         <view className="github-section">
           <view className="section github-layout">
             <view className="github-summary">
-              <text className="section-kicker">03 — OPEN SOURCE ACTIVITY</text>
-              <text className="section-title">A six-year trail.</text>
+              <text className="section-kicker">{t('github.kicker')}</text>
+              <text className="section-title">{t('github.title')}</text>
               <text className="github-total">
-                {githubContributionTotal.toLocaleString()}
+                {formatNumber(githubContributionTotal, locale)}
               </text>
               <text className="github-total-label">
-                GitHub profile contributions · 2021–2026
+                {t('github.totalLabel')}
               </text>
               <text className="github-definition-note">
-                Each bar is the year’s total contribution events, not just
-                commits. Hover a bar for details.
+                {t('github.definition')}
               </text>
               <text className="github-source-note">
-                Annual totals combine eppisapiafsl and eppisapia-legacy where
-                both have activity. The 2021 total includes one contribution
-                from the legacy account. 2026 is year to date.
+                {t('github.accountNote')}
               </text>
               <view className="github-profile-links">
                 <a
@@ -251,10 +198,10 @@ export function App() {
                   href="https://github.com/eppisapiafsl"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="View main GitHub profile (opens in a new tab)"
+                  aria-label={t('github.mainAccountLabel')}
                 >
                   <text className="github-profile-link-text">
-                    Main account ↗
+                    {t('github.mainAccount')}
                   </text>
                 </a>
                 <a
@@ -262,23 +209,20 @@ export function App() {
                   href="https://github.com/eppisapia-legacy"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="View legacy GitHub profile (opens in a new tab)"
+                  aria-label={t('github.legacyAccountLabel')}
                 >
                   <text className="github-profile-link-text">
-                    Legacy account ↗
+                    {t('github.legacyAccount')}
                   </text>
                 </a>
               </view>
             </view>
-            <view
-              className="github-chart"
-              aria-label="Yearly GitHub contribution totals, 2026 through 2021"
-            >
+            <view className="github-chart" aria-label={t('github.chartLabel')}>
               {githubActivity.map((year) => (
                 <view
                   className="github-year-row"
                   key={year.year}
-                  aria-label={`${year.year}: ${year.contributions.toLocaleString()} total GitHub contributions`}
+                  aria-label={`${year.year}: ${formatNumber(year.contributions, locale)} ${t('github.contributionsWord')}`}
                 >
                   <text className="github-year">{year.year}</text>
                   <view className="github-track">
@@ -290,35 +234,30 @@ export function App() {
                     />
                   </view>
                   <text className="github-count">
-                    {year.contributions.toLocaleString()}
+                    {formatNumber(year.contributions, locale)}
                   </text>
                   <view className="github-row-tooltip">
                     <text className="github-tooltip-heading">
-                      {year.year} · {year.contributions.toLocaleString()}{' '}
-                      contributions
+                      {year.year} · {formatNumber(year.contributions, locale)}{' '}
+                      {t('github.tooltipTotal')}
                     </text>
                     <text className="github-tooltip-copy">
-                      This is the annual GitHub contribution-calendar total, not
-                      a commit count.
+                      {t('github.tooltipDefinition')}
                     </text>
                     <text className="github-tooltip-copy">
-                      GitHub can count commits, pull requests, issues, reviews,
-                      and repository creation or forks.
+                      {t('github.tooltipCategories')}
                     </text>
                     <text className="github-tooltip-note">
-                      This snapshot provides the total, not separate counts by
-                      category.
+                      {t('github.tooltipLimitation')}
                     </text>
                   </view>
                 </view>
               ))}
               <text className="github-visibility-note">
-                These are GitHub contribution counts. Blank stretches can
-                reflect work in private GitLab repositories; those reports
-                aren’t publicly available and are outside my control.
+                {t('github.visibilityNote')}
               </text>
               <text className="github-snapshot-note">
-                Snapshot retrieved December 16, 2026 · 2026 is year to date
+                {t('github.snapshotNote')}
               </text>
             </view>
           </view>
@@ -326,51 +265,34 @@ export function App() {
 
         <view className="section toolkit-section">
           <view className="section-heading">
-            <text className="section-kicker">04 — MY TOOLKIT</text>
-            <text className="section-title">The right tool for the layer.</text>
+            <text className="section-kicker">{t('toolkit.kicker')}</text>
+            <text className="section-title">{t('toolkit.title')}</text>
           </view>
           <view className="tool-groups">
-            <view className="tool-group">
-              <text className="tool-label">MOBILE & PRODUCT</text>
-              <text className="tool-list">
-                React Native · Expo · TypeScript · React
-              </text>
-            </view>
-            <view className="tool-group">
-              <text className="tool-label">PLATFORM & DELIVERY</text>
-              <text className="tool-list">
-                CI/CD · Fastlane · GitHub Actions · Developer Experience
-              </text>
-            </view>
-            <view className="tool-group">
-              <text className="tool-label">BACKEND & DATA</text>
-              <text className="tool-list">
-                Node.js · NestJS · GraphQL · PostgreSQL · RabbitMQ
-              </text>
-            </view>
-            <view className="tool-group">
-              <text className="tool-label">QUALITY & INSIGHT</text>
-              <text className="tool-list">
-                Jest · Detox · Sentry · Mixpanel · Performance
-              </text>
-            </view>
+            {translateObject<TranslationCatalog['toolkit']['groups']>(
+              'toolkit.groups',
+            ).map((group) => (
+              <view className="tool-group" key={group.label}>
+                <text className="tool-label">{group.label}</text>
+                <text className="tool-list">{group.items}</text>
+              </view>
+            ))}
           </view>
         </view>
 
         <view className="writing-section">
           <view className="section writing-heading">
             <view>
-              <text className="section-kicker">05 — NOTES FROM THE FIELD</text>
-              <text className="section-title">Writing in progress.</text>
-              <text className="writing-intro">
-                Ideas I’m shaping into practical guides for the engineering
-                community.
-              </text>
+              <text className="section-kicker">{t('writing.kicker')}</text>
+              <text className="section-title">{t('writing.title')}</text>
+              <text className="writing-intro">{t('writing.introduction')}</text>
             </view>
-            <text className="writing-count">01—03 / 2026</text>
+            <text className="writing-count">{t('writing.count')}</text>
           </view>
           <view className="article-list">
-            {articles.map((article, index) => (
+            {translateObject<TranslationCatalog['writing']['articles']>(
+              'writing.articles',
+            ).map((article, index) => (
               <view className="article-card" key={article.title}>
                 <view className="article-meta">
                   <text className="article-category">{article.category}</text>
@@ -386,15 +308,10 @@ export function App() {
 
         <view className="contact-section">
           <text className="section-kicker contact-kicker">
-            HAVE A GOOD PROBLEM TO SOLVE?
+            {t('contact.kicker')}
           </text>
-          <text className="contact-title">
-            Let’s build something that lasts.
-          </text>
-          <text className="contact-copy">
-            Open to thoughtful conversations about mobile platforms, developer
-            experience, and engineering leadership.
-          </text>
+          <text className="contact-title">{t('contact.title')}</text>
+          <text className="contact-copy">{t('contact.introduction')}</text>
           <view className="contact-details">
             <text className="contact-email" text-selection>
               eppisapia@gmail.com
@@ -404,7 +321,7 @@ export function App() {
               href="https://www.linkedin.com/in/eduardo-pisapia-423912138"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="LinkedIn profile (opens in a new tab)"
+              aria-label={t('contact.linkedinLabel')}
             >
               <text className="contact-social">LinkedIn ↗</text>
             </a>
@@ -413,14 +330,14 @@ export function App() {
               href="https://github.com/eppisapiafsl"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="GitHub profile (opens in a new tab)"
+              aria-label={t('contact.githubLabel')}
             >
               <text className="contact-social">GitHub ↗</text>
             </a>
           </view>
           <view className="footer-line">
             <text className="footer-name">Eduardo Pisapia</text>
-            <text className="footer-note">Designed with care · 2026</text>
+            <text className="footer-note">{t('contact.footer')}</text>
           </view>
         </view>
       </view>

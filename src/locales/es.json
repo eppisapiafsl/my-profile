@@ -1,0 +1,170 @@
+{
+  "controls": {
+    "language": "Idioma",
+    "switchToEnglish": "Cambiar idioma a inglés",
+    "switchToSpanish": "Cambiar idioma a español",
+    "theme": "Tema de color",
+    "warmTheme": "Cálido",
+    "darkTheme": "Oscuro"
+  },
+  "topbar": {
+    "descriptor": "OPERACIONES MÓVILES · INGENIERÍA FULL STACK"
+  },
+  "hero": {
+    "eyebrow": "INGENIERO DE SOFTWARE · PLATAFORMAS MÓVILES Y PRODUCTO",
+    "titleLineOne": "Plataformas móviles.",
+    "titleLineTwo": "Productos de principio a fin.",
+    "introduction": "Soy Eduardo, ingeniero de software con más de 10 años de experiencia impulsando plataformas y operaciones móviles, y entregando productos para móvil, frontend y backend.",
+    "scrollLink": "Ver experiencia ↓",
+    "illustrationLabel": "Ilustración abstracta de una plataforma interconectada",
+    "illustrationCaption": "SISTEMAS QUE ESCALAN"
+  },
+  "impact": {
+    "heading": "UNA DÉCADA DE INGENIERÍA",
+    "stats": [
+      {
+        "value": "1M+",
+        "label": "personas atendidas"
+      },
+      {
+        "value": "99,95%",
+        "label": "sesiones sin cierres inesperados"
+      },
+      {
+        "value": "40%",
+        "label": "ciclos de compilación más rápidos"
+      },
+      {
+        "value": "100+",
+        "label": "ingenieros habilitados"
+      }
+    ]
+  },
+  "about": {
+    "kicker": "01 — PERFIL",
+    "title": "Desarrollo plataformas y productos en toda la pila tecnológica.",
+    "paragraphOne": "Mi experiencia abarca ingeniería móvil, frontend y backend: desde soluciones bancarias seguras y sistemas financieros en tiempo real hasta productos de salud digital para más de un millón de personas.",
+    "paragraphTwo": "Operaciones móviles y experiencia de desarrollo son mis principales fortalezas. En Hinge Health cofundé y lideré el equipo de Mobile Operations and Developer Experience. Impulsé la arquitectura móvil, la ingeniería de lanzamientos, CI/CD y los estándares técnicos en una organización con más de 100 colaboradores. También disfruto resolver retos de producto y sistemas en toda la pila tecnológica.",
+    "principles": [
+      "01  Diseñar para escalar",
+      "02  Hacer predecibles los lanzamientos",
+      "03  Mejorar los flujos de desarrollo"
+    ]
+  },
+  "experience": {
+    "kicker": "02 — EXPERIENCIA",
+    "title": "Experiencia y resultados seleccionados.",
+    "aside": "Operaciones móviles · Producto · Fintech",
+    "entries": [
+      {
+        "period": "2026 — ACTUALIDAD",
+        "company": "Independiente",
+        "role": "Ingeniero de Software Sénior · Full Stack y Móvil",
+        "detail": "Impulso entregas de principio a fin en web, móvil y backend: desde arquitectura e implementación hasta integración, pruebas y lanzamiento.",
+        "outcome": "Entrega de producto y operaciones móviles"
+      },
+      {
+        "period": "2021 — 2025",
+        "company": "Hinge Health",
+        "role": "Ingeniero de Software Sénior · Plataforma Móvil",
+        "detail": "Cofundé y lideré Mobile Operations and Developer Experience, estableciendo las bases de plataforma, los estándares y las herramientas para una organización móvil con más de 100 colaboradores.",
+        "outcome": "Inicio: 1–2 min → ~10 s · Tiempo de integración: −60%"
+      },
+      {
+        "period": "2020 — 2021",
+        "company": "BITA",
+        "role": "Ingeniero de Software Full Stack",
+        "detail": "Diseñé servicios de datos financieros basados en eventos y productos de índices bursátiles en tiempo real, desde flujos con RabbitMQ hasta paneles de visualización de mercado.",
+        "outcome": "Datos y análisis de mercado en tiempo real"
+      },
+      {
+        "period": "2016 — 2020",
+        "company": "Equipos de producto fintech y social",
+        "role": "Ingeniero de Software Sénior",
+        "detail": "Desarrollé productos móviles para banca y plataformas sociales, incluida una aplicación de pagos entre personas creada para millones de clientes.",
+        "outcome": "Productos móviles a escala"
+      }
+    ]
+  },
+  "github": {
+    "kicker": "03 — ACTIVIDAD EN CÓDIGO ABIERTO",
+    "title": "Seis años de actividad en GitHub.",
+    "totalLabel": "Eventos de contribución en GitHub · 2021–2026",
+    "definition": "Cada barra muestra el total anual de eventos de contribución, no solo commits. Pasa el cursor sobre una barra para ver detalles.",
+    "accountNote": "Los totales combinan eppisapiafsl y eppisapia-legacy cuando ambos registran actividad. El total de 2021 incluye una contribución de la cuenta anterior. 2026 es el acumulado del año.",
+    "mainAccount": "Cuenta principal ↗",
+    "legacyAccount": "Cuenta anterior ↗",
+    "mainAccountLabel": "Ver perfil principal de GitHub (se abre en una pestaña nueva)",
+    "legacyAccountLabel": "Ver perfil anterior de GitHub (se abre en una pestaña nueva)",
+    "chartLabel": "Totales anuales de contribuciones en GitHub, de 2026 a 2021",
+    "contributionsWord": "contribuciones en GitHub",
+    "tooltipTotal": "eventos de contribución en total",
+    "tooltipDefinition": "Este es el total anual del calendario de contribuciones de GitHub; no equivale al número de commits.",
+    "tooltipCategories": "GitHub puede contar commits, pull requests, issues, revisiones y la creación o bifurcación de repositorios.",
+    "tooltipLimitation": "Este resumen muestra el total, no el desglose por categoría.",
+    "visibilityNote": "Estas cifras corresponden a contribuciones en GitHub. Los espacios en blanco pueden reflejar trabajo en repositorios privados de GitLab; esos reportes no son públicos y están fuera de mi control.",
+    "snapshotNote": "Datos consultados el 16 de diciembre de 2026 · 2026 es el acumulado del año"
+  },
+  "toolkit": {
+    "kicker": "04 — ÁREAS DE PRÁCTICA",
+    "title": "Operaciones móviles es mi especialidad; mi experiencia abarca toda la pila.",
+    "groups": [
+      {
+        "label": "OPERACIONES MÓVILES",
+        "items": "Gestión de lanzamientos · CI/CD · Sistemas de compilación · Experiencia de desarrollo"
+      },
+      {
+        "label": "MÓVIL Y PRODUCTO",
+        "items": "React Native · Expo · TypeScript · Android · iOS"
+      },
+      {
+        "label": "FRONTEND Y BACKEND",
+        "items": "React · Next.js · Node.js · NestJS · GraphQL"
+      },
+      {
+        "label": "CONFIABILIDAD Y CALIDAD",
+        "items": "Jest · Detox · Sentry · Mixpanel · Rendimiento"
+      }
+    ]
+  },
+  "writing": {
+    "kicker": "05 — NOTAS DE CAMPO",
+    "title": "Artículos para la comunidad de ingeniería.",
+    "introduction": "Artículos prácticos sobre operaciones móviles, ingeniería de lanzamientos y desarrollo de software en toda la pila.",
+    "count": "01—04 / 2026",
+    "articles": [
+      {
+        "category": "OPERACIONES MÓVILES",
+        "title": "Un proceso de lanzamientos confiable para el equipo",
+        "summary": "Guía práctica sobre responsables de lanzamiento, CI predecible y operaciones para entregar software móvil de forma confiable.",
+        "status": "EN DESARROLLO"
+      },
+      {
+        "category": "INGENIERÍA DE PLATAFORMA",
+        "title": "Escalar una plataforma móvil para más de 100 ingenieros",
+        "summary": "Cómo la arquitectura de plataforma, la responsabilidad de los lanzamientos y los estándares compartidos sostienen la entrega a medida que crecen los equipos móviles.",
+        "status": "PLANIFICADO"
+      },
+      {
+        "category": "RENDIMIENTO",
+        "title": "Reducir el inicio de una app de dos minutos a diez segundos",
+        "summary": "Análisis técnico de cómo perfilar el inicio, identificar cuellos de botella de arquitectura y mejorar el tiempo de apertura.",
+        "status": "PLANIFICADO"
+      },
+      {
+        "category": "CULTURA DE INGENIERÍA",
+        "title": "Tratar la experiencia de desarrollo como un producto",
+        "summary": "Cómo las herramientas, CI y las buenas configuraciones predeterminadas pueden hacer que el camino confiable sea también el más sencillo.",
+        "status": "PLANIFICADO"
+      }
+    ]
+  },
+  "contact": {
+    "kicker": "CONVERSACIONES TÉCNICAS Y COLABORACIÓN",
+    "title": "Construyamos productos y plataformas confiables.",
+    "introduction": "Abierto a conversar sobre operaciones móviles, ingeniería de producto y desarrollo de software full stack.",
+    "linkedinLabel": "Perfil de LinkedIn (se abre en una pestaña nueva)",
+    "githubLabel": "Perfil de GitHub (se abre en una pestaña nueva)",
+    "footer": "Diseñado con cuidado · 2026"
+  }
+}

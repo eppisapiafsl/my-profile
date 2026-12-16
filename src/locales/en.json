@@ -1,0 +1,170 @@
+{
+  "controls": {
+    "language": "Language",
+    "switchToEnglish": "Switch language to English",
+    "switchToSpanish": "Switch language to Spanish",
+    "theme": "Color theme",
+    "warmTheme": "Warm",
+    "darkTheme": "Dark"
+  },
+  "topbar": {
+    "descriptor": "MOBILE OPERATIONS · FULL-STACK ENGINEERING"
+  },
+  "hero": {
+    "eyebrow": "SOFTWARE ENGINEER · MOBILE PLATFORM & PRODUCT ENGINEERING",
+    "titleLineOne": "Mobile platforms.",
+    "titleLineTwo": "Products from end to end.",
+    "introduction": "I’m Eduardo, a software engineer with 10+ years of experience driving mobile platform and operations work while delivering products across mobile, frontend, and backend.",
+    "scrollLink": "Explore experience ↓",
+    "illustrationLabel": "Abstract illustration of an interconnected platform",
+    "illustrationCaption": "SYSTEMS THAT SCALE"
+  },
+  "impact": {
+    "heading": "A DECADE OF ENGINEERING",
+    "stats": [
+      {
+        "value": "1M+",
+        "label": "people served"
+      },
+      {
+        "value": "99.95%",
+        "label": "crash-free sessions"
+      },
+      {
+        "value": "40%",
+        "label": "faster build cycles"
+      },
+      {
+        "value": "100+",
+        "label": "engineers enabled"
+      }
+    ]
+  },
+  "about": {
+    "kicker": "01 — PROFILE",
+    "title": "I build platforms and products across the stack.",
+    "paragraphOne": "My work spans mobile, frontend, and backend engineering, from secure banking and real-time financial systems to digital healthcare serving more than a million people.",
+    "paragraphTwo": "Mobile Operations and developer experience are my core strengths. At Hinge Health, I co-founded and led the Mobile Operations and Developer Experience team. I drove mobile architecture, release engineering, CI/CD, and engineering standards across an organization with more than 100 contributors. I also enjoy solving product and system problems across the full stack.",
+    "principles": [
+      "01  Design for scale",
+      "02  Make releases predictable",
+      "03  Improve developer workflows"
+    ]
+  },
+  "experience": {
+    "kicker": "02 — EXPERIENCE",
+    "title": "Selected work and outcomes.",
+    "aside": "Mobile Ops · Product engineering · Fintech",
+    "entries": [
+      {
+        "period": "2026 — PRESENT",
+        "company": "Independent",
+        "role": "Senior Software Engineer · Full Stack & Mobile",
+        "detail": "Drive end-to-end delivery across web, mobile, and backend, from architecture and implementation through integration, testing, and release.",
+        "outcome": "Product delivery & mobile operations"
+      },
+      {
+        "period": "2021 — 2025",
+        "company": "Hinge Health",
+        "role": "Senior Software Engineer · Mobile Platform",
+        "detail": "Co-founded and led Mobile Operations and Developer Experience, establishing the platform foundations, standards, and tooling behind a 100+ contributor mobile organization.",
+        "outcome": "Startup: 1–2 min → ~10 sec · Merge time: −60%"
+      },
+      {
+        "period": "2020 — 2021",
+        "company": "BITA",
+        "role": "Full Stack Software Engineer",
+        "detail": "Architected event-driven financial data services and real-time investment index products, from RabbitMQ processing pipelines to market visualization dashboards.",
+        "outcome": "Real-time market data & analytics"
+      },
+      {
+        "period": "2016 — 2020",
+        "company": "Fintech and social product teams",
+        "role": "Senior Software Engineer",
+        "detail": "Delivered mobile products for banking and social platforms, including a peer-to-peer payment application built for millions of customers.",
+        "outcome": "Mobile products built for scale"
+      }
+    ]
+  },
+  "github": {
+    "kicker": "03 — OPEN SOURCE ACTIVITY",
+    "title": "Six years of GitHub activity.",
+    "totalLabel": "GitHub contribution events · 2021–2026",
+    "definition": "Each bar shows the year’s total contribution events, not commits alone. Hover over a bar for details.",
+    "accountNote": "Totals combine eppisapiafsl and eppisapia-legacy where both have activity. The 2021 total includes one contribution from the legacy account. 2026 is year to date.",
+    "mainAccount": "Main account ↗",
+    "legacyAccount": "Legacy account ↗",
+    "mainAccountLabel": "View main GitHub profile (opens in a new tab)",
+    "legacyAccountLabel": "View legacy GitHub profile (opens in a new tab)",
+    "chartLabel": "Yearly GitHub contribution totals, 2026 through 2021",
+    "contributionsWord": "GitHub contributions",
+    "tooltipTotal": "total contribution events",
+    "tooltipDefinition": "This is the annual GitHub contribution-calendar total, not a commit count.",
+    "tooltipCategories": "GitHub can count commits, pull requests, issues, reviews, and repository creation or forks.",
+    "tooltipLimitation": "This snapshot provides the total, not separate counts by category.",
+    "visibilityNote": "These are GitHub contribution counts. Blank stretches can reflect work in private GitLab repositories; those reports aren’t publicly available and are outside my control.",
+    "snapshotNote": "Snapshot retrieved December 16, 2026 · 2026 is year to date"
+  },
+  "toolkit": {
+    "kicker": "04 — AREAS OF PRACTICE",
+    "title": "Mobile Ops is my specialty; my engineering spans the full stack.",
+    "groups": [
+      {
+        "label": "MOBILE OPERATIONS",
+        "items": "Release management · CI/CD · Build systems · Developer experience"
+      },
+      {
+        "label": "MOBILE & PRODUCT",
+        "items": "React Native · Expo · TypeScript · Android · iOS"
+      },
+      {
+        "label": "FRONTEND & BACKEND",
+        "items": "React · Next.js · Node.js · NestJS · GraphQL"
+      },
+      {
+        "label": "RELIABILITY & QUALITY",
+        "items": "Jest · Detox · Sentry · Mixpanel · Performance"
+      }
+    ]
+  },
+  "writing": {
+    "kicker": "05 — FIELD NOTES",
+    "title": "Writing for the engineering community.",
+    "introduction": "Practical articles on mobile operations, release engineering, and building software across the stack.",
+    "count": "01—04 / 2026",
+    "articles": [
+      {
+        "category": "MOBILE OPERATIONS",
+        "title": "A release process teams can trust",
+        "summary": "A practical guide to release ownership, predictable CI, and operating practices for dependable mobile delivery.",
+        "status": "IN PROGRESS"
+      },
+      {
+        "category": "PLATFORM ENGINEERING",
+        "title": "Scaling a mobile platform across 100+ engineers",
+        "summary": "How platform architecture, release ownership, and shared standards sustain delivery as mobile teams grow.",
+        "status": "PLANNED"
+      },
+      {
+        "category": "PERFORMANCE",
+        "title": "Reducing app startup from two minutes to ten seconds",
+        "summary": "A technical look at profiling startup paths, identifying architectural bottlenecks, and improving launch performance.",
+        "status": "PLANNED"
+      },
+      {
+        "category": "ENGINEERING CULTURE",
+        "title": "Treating developer experience as a product",
+        "summary": "How engineering tools, CI, and clear defaults can make the reliable path the easiest path.",
+        "status": "PLANNED"
+      }
+    ]
+  },
+  "contact": {
+    "kicker": "TECHNICAL CONVERSATIONS & COLLABORATION",
+    "title": "Let’s build reliable products and platforms.",
+    "introduction": "Open to conversations about Mobile Operations, product engineering, and full-stack software delivery.",
+    "linkedinLabel": "LinkedIn profile (opens in a new tab)",
+    "githubLabel": "GitHub profile (opens in a new tab)",
+    "footer": "Designed with care · 2026"
+  }
+}

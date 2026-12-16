@@ -24,5 +24,7 @@ Husky runs the TypeScript check and ESLint before each push. Keep those checks q
 ## Project structure
 
 - `src/App.tsx` contains the page sections and their resume-backed content.
+- `src/locales/en.json` and `src/locales/es.json` contain the English and Spanish page copy; `src/localization/i18n.ts` configures i18next for Lynx.
 - `src/App.css` contains the visual tokens, responsive layouts, and dark/warm themes.
 - `.husky/pre-push` runs the local quality checks.
+- `docs/AI_CONTENT_GUIDE.md` defines localization and portfolio voice guidelines.
