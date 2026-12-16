@@ -20,7 +20,11 @@ export default defineConfig({
     pluginTypeCheck(),
   ],
   environments: {
-    web: {},
+    web: {
+      output: {
+        assetPrefix: 'my-profile/',
+      }
+    },
     lynx: {},
   },
 });
