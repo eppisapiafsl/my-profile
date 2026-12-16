@@ -1,2 +1,28 @@
-# my-profile
-A playground to display my experience and test new frameworks
+# Eduardo Pisapia — Portfolio
+
+A ReactLynx portfolio for a mobile platform and developer experience engineer. It includes a profile, selected experience, impact metrics, a skills overview, and a writing section for planned community articles.
+
+## Development
+
+```sh
+npm install
+npm run dev
+```
+
+The project builds both web and Lynx bundles with Rsbuild.
+
+## Validation
+
+```sh
+npm run typecheck
+npm run lint
+npm run build
+```
+
+Husky runs the TypeScript check and ESLint before each push. Keep those checks quick and deterministic so problems are caught before publishing a branch.
+
+## Project structure
+
+- `src/App.tsx` contains the page sections and their resume-backed content.
+- `src/App.css` contains the visual tokens, responsive layouts, and dark/warm themes.
+- `.husky/pre-push` runs the local quality checks.
