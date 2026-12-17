@@ -245,13 +245,16 @@ export function App() {
 
         <view className="signal-strip impact-showcase" id="impact">
           <text className="signal-label">{t('impact.heading')}</text>
-          <view className="stat-grid">
-            {translateObject<TranslationCatalog['impact']['stats']>(
-              'impact.stats',
-            ).map((stat) => (
-              <view className="stat" key={stat.label}>
-                <text className="stat-value">{stat.value}</text>
-                <text className="stat-label">{stat.label}</text>
+          <view className="project-grid">
+            {translateObject<TranslationCatalog['impact']['projects']>(
+              'impact.projects',
+            ).map((project, index) => (
+              <view className="project-card" key={project.name}>
+                <text className="project-index">0{index + 1}</text>
+                <text className="project-name">{project.name}</text>
+                <text className="project-description">
+                  {project.description}
+                </text>
               </view>
             ))}
           </view>

@@ -276,47 +276,39 @@
   min-width: 126px;
 }
 
-.stat-grid {
-  flex: 1;
-  display: flex;
-  justify-content: space-between;
-  gap: 20px;
-}
-
-.impact-showcase .stat-grid {
+.impact-showcase .project-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
-  margin-top: 0;
 }
 
-.stat {
+.project-card {
   display: flex;
   flex-direction: column;
-  gap: 5px;
-}
-
-.impact-showcase .stat {
-  min-height: 112px;
-  justify-content: center;
   gap: 10px;
-  padding: 18px 20px;
+  padding: 22px 24px;
   border: 1px solid var(--line);
   border-radius: 12px;
   background-color: var(--surface-raised);
 }
 
-.stat-value {
-  color: var(--ink);
-  font-size: 32px;
-  font-weight: 650;
-  letter-spacing: -1px;
+.project-index {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
 }
 
-.stat-label {
+.project-name {
+  color: var(--ink);
+  font-size: 20px;
+  font-weight: 650;
+}
+
+.project-description {
   color: var(--text-secondary);
   font-size: 14px;
-  line-height: 1.4;
+  line-height: 1.55;
 }
 
 .section {
@@ -827,15 +819,8 @@
     display: block;
   }
 
-  .stat-grid {
-    flex-wrap: wrap;
-    justify-content: flex-start;
-    gap: 22px 9vw;
-    margin-top: 22px;
-  }
-
-  .stat {
-    width: 35%;
+  .impact-showcase .project-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .section {
@@ -1017,7 +1002,6 @@ text {
 .theme-toggle-text,
 .hero-email-link,
 .hero-link,
-.stat-label,
 .principle,
 .section-aside,
 .writing-count,
@@ -1060,7 +1044,6 @@ text {
   font-size: 12px;
 }
 
-.stat-label,
 .experience-period,
 .outcome-text,
 .github-source-note,
@@ -1166,10 +1149,6 @@ text {
 
   .hero {
     gap: 4vw;
-  }
-
-  .impact-showcase .stat-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .experience-row,

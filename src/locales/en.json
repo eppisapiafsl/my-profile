@@ -12,7 +12,7 @@
   },
   "navigation": {
     "experience": "Experience",
-    "impact": "Impact",
+    "impact": "Portfolio",
     "focusAreas": "Focus areas",
     "writing": "Writing",
     "contact": "Contact"
@@ -52,23 +52,51 @@
     ]
   },
   "impact": {
-    "heading": "SELECTED IMPACT",
-    "stats": [
+    "heading": "SELECTED PORTFOLIO",
+    "projects": [
       {
-        "value": "1M+",
-        "label": "people served"
+        "name": "Digitel Mobile App",
+        "description": "Manage Digitel lines, check balances and data usage, buy prepaid eSIMs, recharge service, manage plans, and pay postpaid bills."
       },
       {
-        "value": "99.95%",
-        "label": "crash-free sessions"
+        "name": "Mercantil T Pago",
+        "description": "Venezuela’s first peer-to-peer payment app, integrated into Mercantil mobile banking for contact-based and merchant payments, QR payments, C2P codes, transfers, and bill payments."
       },
       {
-        "value": "40%",
-        "label": "faster build cycles"
+        "name": "Voygo · Peru Travel Card",
+        "description": "A mobile app that helps travel crews manage expenses through the Voygo payment card."
       },
       {
-        "value": "100+",
-        "label": "engineers enabled"
+        "name": "my.Gallery",
+        "description": "An Instagram-like app for artists to share and promote their galleries."
+      },
+      {
+        "name": "Banca+",
+        "description": "A mobile banking suite supported by a backend-for-frontend (BFF)."
+      },
+      {
+        "name": "BancaAmiga",
+        "description": "A Banca Amiga banking app connected through Banca+."
+      },
+      {
+        "name": "Kiraso",
+        "description": "A custom company framework for generating mobile banking applications."
+      },
+      {
+        "name": "Freddy’s",
+        "description": "Redesigned the Freddy’s restaurant app with GIS-connected location search, order customization for pickup, delivery, or dine-in, saved orders, and Rewards."
+      },
+      {
+        "name": "Hinge Health",
+        "description": "A digital care app for joint, muscle, pelvic-floor, and migraine conditions, with personalized exercise plans, real-time movement feedback, care-team messaging and video visits, progress tracking, and an optional Enso pain-relief wearable and pelvic trainer."
+      },
+      {
+        "name": "BITA",
+        "description": "Index technology and data services for passive and systematic investing, including tools for index design, calculation, and analytics."
+      },
+      {
+        "name": "BitaCore",
+        "description": "A platform to build, backtest, and analyze indexes and rule-based strategies, with index and universe builders, basket calculations, rebalancing, factsheets, custom data uploads, and cloud or API delivery."
       }
     ]
   },

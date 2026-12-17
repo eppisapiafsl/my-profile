@@ -12,7 +12,7 @@
   },
   "navigation": {
     "experience": "Experiencia",
-    "impact": "Impacto",
+    "impact": "Portafolio",
     "focusAreas": "Áreas clave",
     "writing": "Artículos",
     "contact": "Contacto"
@@ -52,23 +52,51 @@
     ]
   },
   "impact": {
-    "heading": "IMPACTO SELECCIONADO",
-    "stats": [
+    "heading": "PORTAFOLIO SELECCIONADO",
+    "projects": [
       {
-        "value": "1M+",
-        "label": "personas atendidas"
+        "name": "Digitel Mobile App",
+        "description": "Gestiona tus líneas Digitel, consulta saldo y consumo de datos, compra eSIM prepagadas, recarga y administra planes, y paga facturas pospago."
       },
       {
-        "value": "99,95%",
-        "label": "sesiones sin cierres inesperados"
+        "name": "Mercantil T Pago",
+        "description": "La primera aplicación de pagos entre pares de Venezuela, integrada en la banca móvil Mercantil para pagos a contactos y comercios, pagos con QR, claves C2P, transferencias y servicios."
       },
       {
-        "value": "40%",
-        "label": "ciclos de compilación más rápidos"
+        "name": "Voygo · Tarjeta de viaje de Perú",
+        "description": "Aplicación móvil para que el personal de viajes gestione sus gastos con la tarjeta de pago Voygo."
       },
       {
-        "value": "100+",
-        "label": "ingenieros habilitados"
+        "name": "my.Gallery",
+        "description": "Una aplicación similar a Instagram para que artistas compartan y promocionen sus galerías."
+      },
+      {
+        "name": "Banca+",
+        "description": "Suite de banca móvil con backend BFF (backend para frontend)."
+      },
+      {
+        "name": "BancaAmiga",
+        "description": "Aplicación bancaria de Banca Amiga conectada a través de Banca+."
+      },
+      {
+        "name": "Kiraso",
+        "description": "Framework corporativo personalizado para generar aplicaciones de banca móvil."
+      },
+      {
+        "name": "Freddy’s",
+        "description": "Rediseño de la aplicación de Freddy’s con búsqueda de restaurantes conectada a GIS, pedidos personalizados para recoger, recibir o consumir en el local, pedidos guardados y recompensas."
+      },
+      {
+        "name": "Hinge Health",
+        "description": "Aplicación de atención digital para afecciones articulares, musculares, del suelo pélvico y migrañas, con ejercicios personalizados, retroalimentación de movimiento en tiempo real, mensajería y videollamadas con el equipo de atención, seguimiento del progreso y un dispositivo Enso para aliviar el dolor y entrenador pélvico opcionales."
+      },
+      {
+        "name": "BITA",
+        "description": "Tecnología y servicios de datos para índices de inversión pasiva y sistemática, con herramientas para diseñar, calcular y analizar índices."
+      },
+      {
+        "name": "BitaCore",
+        "description": "Plataforma para crear, probar y analizar índices y estrategias basadas en reglas, con constructores de índices y universos, cálculo de canastas, rebalanceo, fichas informativas, carga de datos personalizados y entrega en la nube o por API."
       }
     ]
   },

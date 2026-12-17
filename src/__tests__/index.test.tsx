@@ -7,9 +7,26 @@ import { expect, test } from '@rstest/core';
 
 import { App } from '../App';
 
-test('App', async () => {
-  const { findByText } = render(<App />);
-  const element = await findByText('Tap the logo and have fun!');
+test('App displays the portfolio projects', async () => {
+  const { container } = render(<App />);
+  const projectNames = Array.from(
+    container.querySelectorAll('.project-name'),
+    (element) => element.textContent,
+  );
 
-  expect(element).toBeInTheDocument();
+  for (const projectName of [
+    'Digitel Mobile App',
+    'Mercantil T Pago',
+    'Voygo · Peru Travel Card',
+    'my.Gallery',
+    'Banca+',
+    'BancaAmiga',
+    'Kiraso',
+    'Freddy’s',
+    'Hinge Health',
+    'BITA',
+    'BitaCore',
+  ]) {
+    expect(projectNames).toContain(projectName);
+  }
 });
